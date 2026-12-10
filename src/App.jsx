@@ -6,11 +6,12 @@ import NotFound from './pages/NotFound'
 import Login from './pages/Login'
 import Register from './pages/Register'
 import Cart from './pages/Cart'
+import Navbar from './components/Navbar'
 
 function App (){
   return (
     <div className='flex min-h-screen flex-col bg-slate-50 text-slate-900'>
-      <h1>Navbar</h1>
+      <Navbar/>
       <Routes>
         <Route path='/' element={ <Home/>} />
         <Route path='/login' element={ <Login/>} />
